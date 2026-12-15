@@ -116,7 +116,7 @@ This code was used in the following paper. If it is useful for your work, please
 ## 7) Authors
 
 - Oscar Demeulenaere (author)
-- Athanasios (Thanasi) G. Athanassiadis (contributor: meshing, IO & misc)
+- [Athanasios G. Athanassiadis](https://github.com/thanasi) (contributor: meshing, IO & misc)
 
 ## 8) License
 
