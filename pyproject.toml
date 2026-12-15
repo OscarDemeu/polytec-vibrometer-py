@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[project]
+name = "vibrometer"
+version = "1.0"
+dependencies = [
+  "numpy",
+  "matplotlib",
+  "scipy",
+  "ipython",
+  "ipykernel",
+  "ipywidgets",
+  "ipympl",
+  "jupyter",
+  "pyuff<3",
+  "cmcrameri"
+]
+
+requires-python = ">=3.9"
+authors = [
+  {name = "Oscar Demeulenaere"}
+]
+maintainers = [
+  {name = "Oscar Demeulenaere"}
+]
+description = "Analyze Output Data from experiments with a Polytec Vibrometer"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[dependency-groups]
+dev = [
+  # only needed by notebooks/example_of_manual_loading_for_large_files.ipynb
+  "pandas",
+  "tqdm",
+  # tests
+  "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+  # the old pyuff names are needed for its older versions, see "pyuff<3" above
+  "ignore:UFF.*deprecated:DeprecationWarning",
+]
